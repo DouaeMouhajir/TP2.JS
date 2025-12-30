@@ -1,0 +1,22 @@
+/* Thème clair (par défaut) */
+body {
+    background-color: #f5f5f5;
+    color: #000;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* Thème sombre */
+body.dark {
+    background-color: #111;
+    color: #fff;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
